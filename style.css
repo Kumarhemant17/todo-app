@@ -1,15 +1,18 @@
+/* Reset default browser styles */
 *{
     margin: 0;
     padding: 0;
     font-family:'M PLUS Rounded 1c';
     box-sizing: border-box;
 }
+/* Full screen container with background */
 .container{
     width: 100%;
     min-height: 100vh;
     background: linear-gradient(135deg, #f4f1e2);
     padding:10px;
 }
+/* Main To-Do app box */
 .todo-app{
     width: 100%;
     max-width: 540px;
@@ -18,16 +21,19 @@
     padding:40px 30px 70px;
     border-radius: 10px;
 }
+/* Heading style */
 .todo-app h2{
     color: #002765;
     display: flex;
     align-items: center;
     margin-bottom: 20px;
 }
+/* Icon beside heading */
 .todo-app h2 img{
     width: 40px;
     margin-left: 10px;
 }
+/* Input + button row */
 .row{
     display: flex;
     align-items: center;
@@ -37,6 +43,7 @@
     padding-left: 20px;
     margin-bottom: 25px;
 }
+/* Input box styling */
 input{
     flex: 1;
     border: none;
@@ -45,6 +52,7 @@ input{
     padding:10px;
     font-weight: 14px;
 }
+/* Add button styling */
 button{
     border: none;
     outline: none;
@@ -55,6 +63,7 @@ button{
     cursor:pointer;
     border-radius: 40px;
 }
+/* Task list items */
 ul li{
     list-style: none;
     font-size: 17px;
@@ -63,6 +72,7 @@ ul li{
     cursor: pointer;
     position: relative;
 }
+/* Circle icon before each task (unchecked) */
 ul li::before{
     content:'';
     position:absolute;
@@ -74,13 +84,19 @@ ul li::before{
     background-position: center;
     top:12px;
     left: 8px;
-}ul li.checked{
+ 
+}
+/* Checked task style */
+ul li.checked{
     color:#555;
     text-decoration: line-through;
 }
+/* Change icon when task is completed */
 ul li.checked::before{
     background-image: url(images/checked.jpg);
 }
+/* Delete button (X) */
+
 ul li span{
     position: absolute;
     right:0;
@@ -93,6 +109,7 @@ ul li span{
     text-align: center;
     border-radius: 50%;
 }
+/* Hover effect for delete button */
 ul li span:hover{
     background: #edeef0;
 }

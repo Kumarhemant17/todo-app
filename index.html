@@ -1,19 +1,26 @@
 <!doctype html>
 <html lang="en">
   <head>
+    <!-- Character encoding -->
     <meta charset="UTF-8" />
+     <!-- Compatibility for older browsers -->
     <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <!-- Responsive design for mobile devices -->
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>To-Do List App</title>
     <link rel="stylesheet" href="style.css" />
   </head>
   <body>
+        <!-- Main container -->
     <div class="container">
+      <!-- To-Do App Box -->
         <div class="todo-app">
             <h2> TO-DO List <img src="images/icon.png"></h2>
             <div class="row">
+              <!-- Input box to enter new task -->
                 <input type="text" id="input-box" placeholder="Add New Task">
                 <button onclick="addTask()">Add</button>
+              <!-- List container where tasks will be added dynamically -->
             </div>
             <ul id="list-container">
               <!---- <li class="checked">Task 1</li>-->  
